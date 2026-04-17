@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+
+:root {
+  --background: #ffffff;
+  --background: black;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-monda: var(--font-monda);
+  --font-cursive: var(--font-cursive);
+  --font-sora: var(--font-sora);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: black;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  /* color: var(--foreground); */
+  font-family: var(--font-monda);
+ 
+}
+/* Move pagination down */
+.recent-work-slider .swiper-pagination {
+  bottom: 0px !important; 
+  z-index: 10000;
+}
+
+/* Default dots */
+.recent-work-slider .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background: #444; 
+  opacity: 1;
+}
+
+/* Active dot */
+.recent-work-slider .swiper-pagination-bullet-active {
+  background: #8750f7; 
+  transform: scale(1.2);
+}
+.logo {
+  font-family: var(--font-cursive);
+  color: #8750f7 !important;
+}
+
+@layer base {
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus,
+  textarea:-webkit-autofill,
+  select:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 1000px #000000 inset !important;
+    box-shadow: 0 0 0 1000px #000000 inset !important;
+    -webkit-text-fill-color: #ffffff !important;
+    caret-color: #ffffff;
+    border: 1px solid #1c1f2b !important;
+    transition: background-color 9999s ease-in-out 0s;
+  }
+
+  input:-webkit-autofill:focus,
+  textarea:-webkit-autofill:focus,
+  select:-webkit-autofill:focus {
+    -webkit-box-shadow: 0 0 0 1000px #000000 inset !important;
+    box-shadow: 0 0 0 1000px #000000 inset !important;
+    border: 1px solid #8750f7 !important;
+  }
+}
+
