@@ -2,7 +2,7 @@ export const experienceData = [
   {
     role: "Frontend Developer(volunteer)",
     company:
-      "Reaching Out to African Girls Initiative (ROTAGI) (United Kingdom)",
+      "Reaching Out to African Girls Initiative, United Kingdom (ROTAGI) (Remote)",
     date: "Jan 2026 - Present",
     desc: [
       "Built scalable and user-focused web applications using Next.js,TypeScript, Tailwind",
@@ -22,7 +22,7 @@ export const experienceData = [
   },
   {
     role: "Frontend Developer",
-    company: "Kinuit (India)",
+    company: "Kinuit, India (Remote)",
     date: "Nov 2025 - Mar 2026",
     desc: [
       "Built and scaled a startup product from the ground up using React and TypeScript.",

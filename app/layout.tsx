@@ -44,19 +44,6 @@ export default function RootLayout({
         <RiotBubbles/>
         <main className="pt-20">
           {children}
-          {/* <ToastContainer
-        position="top-right"
-        autoClose={3500}
-        hideProgressBar={false}
-        newestOnTop
-        closeOnClick
-        pauseOnHover
-        draggable
-        theme="dark"
-        toastClassName="!rounded-2xl !border !border-[#2a2235] !bg-[#140c1c] !text-white !shadow-[0_10px_40px_rgba(0,0,0,0.35)]"
-        bodyClassName="!text-sm !font-medium"
-        progressClassName="!bg-[#8750f7]"
-      /> */}
         </main>
         <Footer/>
       </body>

@@ -6,14 +6,14 @@ import RecentWork from "@/Component/Project/Project";
 import Contact from "@/Component/Contact/Contact";
 
 export default async function Home() {
-   await new Promise((resolve) => setTimeout(resolve, 2000));
+   await new Promise((resolve) => setTimeout(resolve, 2500));
   return (
     <main className="min-h-screen ">
         <div className="">
             <Hero/>
         </div>
         <About/>
-        {/* <MyWork/> */}
+
         <ExperienceTabs/>
         <RecentWork/>
         <Contact/>
