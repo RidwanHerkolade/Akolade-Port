@@ -51,13 +51,13 @@ export const projects: ProjectType[] = [
   },
   {
     id: 5,
-    title: "EcoMart",
+    title: "AFRICORN",
     description:
-      "EcoMart is a responsive e-commerce web app for browsing and purchasing electronics and shoes.",
-    image: "/img/ecoimg.jpg",
-    link: "https://ecomarti.netlify.app/",
-    github: "https://github.com/RidwanHerkolade/Ecomart",
-    tools: ["React JS", "CSS", "Material UI", "Framer Motion"],
+      "AFRICORN is a responsive e-commerce web app for browsing and purchasing electronics and shoes.",
+    image: "/img/image.png",
+    link: "https://africorn-5x2djztv7-ridwanherkolades-projects.vercel.app/",
+    github: "https://github.com/RidwanHerkolade/AFRICORN",
+    tools: ["Next js", "Typescript", "Tailwind CSS", "React-icon", "Framer Motion"],
   },
   {
     id: 6,
@@ -71,12 +71,12 @@ export const projects: ProjectType[] = [
   },
   {
     id: 7,
-    title: "Keeper",
+    title: "Kinuit",
     description:
-      "Keeper is a web app designed to help users manage daily tasks with create, update, and delete functionality.",
-    image: "/img/keeper.jpg",
-    link: "https://ridkeep.netlify.app",
-    github: "https://github.com/RidwanHerkolade/Keeper-App",
-    tools: ["React JS", "CSS", "Material UI"],
+      "Kinuit is a multipage networking web app for connecting professionals and sharing knowledge.",
+    image: "/img/image1.png",
+    link: "https://kin-l.netlify.app/",
+    github: "https://github.com/RidwanHerkolade/kinuit-agency",
+    tools: ["React JS", "Tailwind CSS", "Framer Motion", ],
   },
 ];

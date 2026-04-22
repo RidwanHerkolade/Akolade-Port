@@ -27,9 +27,9 @@ const Hero = () => {
 
             <div className="flex w-full flex-wrap items-center gap-3 sm:gap-4">
               <a
-                href="/img/ridwan_lasisi_frontEnd.pdf"
+                href="/img/ridwanAkolade_frontEnd.pdf"
                 target="_blank"
-                download="ridwan_lasisi_frontEnd.pdf"
+                download="ridwanAkolade_frontEnd.pdf"
                 className="inline-flex min-w-[160px] items-center justify-center gap-2 rounded-full border border-[#8750f7] px-5 py-3 text-sm font-medium text-[#8750f7] transition-all duration-300 hover:bg-[#8750f7] hover:text-white sm:px-6 sm:text-base md:px-7 md:py-3.5"
               >
                 Download CV
